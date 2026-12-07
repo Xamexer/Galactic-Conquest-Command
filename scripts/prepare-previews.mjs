@@ -17,7 +17,7 @@ for(const faction of Object.values(FACTIONS)){
   for(const model of new Set(faction.models)){
     const file=path.join(source,'models',model+'.glb');
     const bytes=await fs.readFile(file),json=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)).toString());
-    for(const image of json.images||[]){if(!image.uri||image.uri.startsWith('data:'))continue;const base=path.basename(image.uri);if(base!==image.uri.replace(/^\.\//,''))throw Error('Unexpected image path');await fs.copyFile(path.join(source,'textures',base),path.join(target,base));image.uri='./'+base;}
+    for(const image of json.images||[]){if(!image.uri||image.uri.startsWith('data:'))continue;const base=path.basename(image.uri);if(base!==image.uri.replace(/^\.\//,''))throw Error('Unexpected image path');const modelTexture=path.join(source,'models',base),texture=await fs.stat(modelTexture).catch(()=>null)?modelTexture:path.join(source,'textures',base);await fs.copyFile(texture,path.join(target,base));image.uri='./'+base;}
     const data=Buffer.from(JSON.stringify(json)),body=Buffer.concat([data,Buffer.alloc((4-data.length%4)%4,32)]),header=Buffer.from(bytes.subarray(0,20)),rest=bytes.subarray(20+bytes.readUInt32LE(12));header.writeUInt32LE(20+body.length+rest.length,8);header.writeUInt32LE(body.length,12);await fs.writeFile(path.join(target,model+'.glb'),Buffer.concat([header,body,rest]));
   }
   console.log('Prepared '+side+' unit previews');

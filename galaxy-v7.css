@@ -195,3 +195,16 @@ dialog.battle-dialog:has(.battle-seats) { display:flex;flex-direction:column;hei
   .campaign-duration { border-left:0;border-top:1px solid #83bde32e;padding:18px 0 0; }
   .setting-grid.campaign-settings { grid-template-columns:1fr; }
 }
+
+html:lang(en) #galaxy .homeworld .world-name::after { content:' · BASE'; }
+@media (min-width:801px) and (max-width:1500px) {
+  .hud { gap:12px; }
+  .brand { flex-shrink:0; }
+  .wallets { flex:1;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px; }
+  .wallet { min-width:0;padding:10px;gap:7px; }
+  .wallet-seal { width:28px;height:28px;flex-shrink:0; }
+  .wallet-label { min-width:0;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+  .wallet-label small { font-size:8px; }
+  .wallet-amount { flex-shrink:0;padding-left:4px;font-size:21px;letter-spacing:0; }
+  .hud-actions .status-chip { display:none; }
+}

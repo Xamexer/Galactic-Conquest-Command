@@ -5,6 +5,65 @@ export function getLanguage(){return language;}
 export function setLanguage(value){language=value==='de'?'de':'en';refresh();return language;}
 export function formatNumber(value){return new Intl.NumberFormat(language==='de'?'de-DE':'en-US').format(Math.round(value));}
 const phrases=`
+Oberfläche|Surface
+Einheitenarchiv|Unit archive
+Zur Armee|Back to army
+Dauerhaft freischalten|Unlock permanently
+Ein Bonus pro Team und Gefecht.|One bonus per team per battle.
+Plätze|Slots
+Neubauten starten nächste Runde.|New ships are ready next round.
+Ziel wählen|Choose destination
+Ziel bestimmen|Choose destination
+ein Sprung|one jump
+Befehle prüfen.|Review orders.
+Der nächste Kommandant übernimmt die Galaxis.|The next commander takes over the galaxy.
+übernimmt als Nächstes.|takes command next.
+Fehlende Truppen mit einer Bestellung auffüllen · 2 Nova pro Truppe.|Resupply missing troops in one order · 2 Nova per troop.
+Für Nachschub und Ausbau an eigener Welt oder Relais anlegen.|Dock at an owned world or relay for resupply and upgrades.
+Stationen bauen ausschließlich Ersatzkorvetten.|Stations can only build replacement corvettes.
+Ersatzkorvette kostenlos bei|Free replacement corvette at
+Startbasis ·|Starting base ·
+verstärkte Garnison|reinforced garrison
+Die Steuerung ist fest zugewiesen.|Controls are assigned to a fixed player.
+Einsatzklassen|Loadout classes
+Schiff|Ship
+Truppe|Troop
+Neubauten|New ships
+Erobert|Capture
+erobert|captures
+sichert|secures
+zieht nach|moves to
+erhält|receives
+verloren|lost
+zerstört|destroyed
+aufgefüllt|resupplied
+gekauft|purchased
+ausgebaut|upgraded
+gebaut|built
+gewinnt|wins
+Kommando|Command
+Verbunden|Connected
+Modell|Model
+Karte|Map
+Karten|Maps
+Einmal +30 Verstärkungen, sobald eure Reserven auf 30 fallen.|Adds 30 reinforcements once when your reserves fall to 30.
+schnellere Ausdauer-Regeneration. Noch nicht für diese Mod-Konfiguration verifiziert.|Faster stamina regeneration. Not yet verified for this mod configuration.
+Raumpunkte|Space points
+bei Gleichstand nächste Führung|next lead wins a tie
+bestätigt jeweils euren Einsatz.|confirm each team's loadout.
+Fraktion|Faction
+Einsatzbonus|Battle bonus
+Zusätzlich zu|In addition to
+Neue Runde|New round
+Versorgung eingetroffen|Income received
+Siegprämie|Victory reward
+Kommandoetat|Command allowance
+Angreifer|Attacker
+Verteidiger|Defender
+Spielbrücke|Game bridge
+ausgewählt|selected
+umschalten|toggle
+Einstellungen|Settings
 Controller prüfen und neu zuordnen|Check and reassign controllers
 Weltraum-Ambiente umschalten|Toggle space ambience
 Pause und Einstellungen|Pause and settings

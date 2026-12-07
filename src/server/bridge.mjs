@@ -17,6 +17,17 @@ import {prepareCameraAssets,privateAssetDirectories,privatizeAssetDirectories,fi
 const exec=promisify(execFile);
 export const GUID='Galactic Conquest Command';
 export const HANDLER='Galactic Conquest Command.js';
+export async function missingMissionFiles(gameDir,entry){
+  if(!entry)return [];
+  const root=path.resolve(gameDir),files=[entry.source?.split('#')[0],...(entry.loads||[]).map(load=>load.file)].filter(Boolean);
+  const missing=[];
+  for(const relative of new Set(files)){
+    const file=path.resolve(root,relative);
+    if(!file.startsWith(root+path.sep))throw Error('Mission file escapes GameData.');
+    if(!await exists(file))missing.push(relative);
+  }
+  return missing;
+}
 export function parseLauncherProgress(text,expected){
   const assigned=Number(text.match(/^TotalAssignedPlayers=(\d+)/m)?.[1]||0);
   const windows=text.match(/^ConfiguredWindows=(\d+)/m);
@@ -173,6 +184,9 @@ export class BattleBridge {
       const b=state.battle;if(!b||!b.ready[0]||!b.ready[1])throw new Error('Beide Teams müssen ihren Schlachtplan bestätigen.');
       const audit=await readJson(path.join(this.root,'assets','mod-audit.json'));
       const health=missionHealth(audit,b.mission);
+      if(!system.gameDir)throw Error('Battlefront II was not found. Run setup.bat.');
+      const localMissing=await missingMissionFiles(system.gameDir,health.entry);
+      if(localMissing.length)throw Error('Required mission files are missing from your installation: '+localMissing.join(', ')+'. Install matching mod content or choose an installed location.');
       if(!health.available)throw new Error(`Die Missionsprüfung meldet fehlende Dateien oder Skriptfehler für ${b.mission}: ${health.missing.join(', ')||health.errors.join(', ')}. Wählt eine andere Karte. Details im lokalen Archiv.`);
       if(b.started)throw new Error('Diese Schlacht wurde schon gestartet.');
       if(!(await this.status(system)).installed)throw new Error('Bitte zuerst unter System die Nucleus-Brücke einrichten.');

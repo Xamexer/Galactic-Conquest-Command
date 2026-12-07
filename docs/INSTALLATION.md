@@ -29,11 +29,23 @@ For PlayStation controllers, use an Xbox-compatible virtual output such as your 
 
 ## Game and mod content
 
-The current native integration targets the Steam version of the original 2005 game and the [Battlefront II Remaster project](https://www.moddb.com/mods/hd-graphics-mod), including its Remaster scripting hook. Other EXE builds are not guaranteed to support every integration feature.
+The current native integration targets the Steam version of the original 2005 game and the [Battlefront II Remaster project](https://www.moddb.com/mods/hd-graphics-mod). The tested all-in-one release is the [November 2026 installer](https://www.moddb.com/mods/hd-graphics-mod/downloads/battlefront-2-remaster-installer-10). Its author states that Anakin's Remaster and Patch 1.3 are included; do not install separate older copies over it. Other EXE builds are not guaranteed to support every integration feature.
 
 The catalog was developed against installed Remaster/conversion content including additional orbital maps, Saleucami, Sullust, Umbara and Tatooine locations. Obtain mods from their authors. [Harrisonfog's maps](https://www.moddb.com/mods/realistic-maps-by-harrisonfog-rezzed) include the additional Umbara Capital City download. The mod packs themselves are not bundled or silently downloaded by setup.
 
 The repository's mission audit describes the development installation. It is not proof that another PC has the same maps. Missing files are checked again before launch. Install matching content or restrict your custom campaign selection to installed locations. Hoth and Endor are Galactic Civil War ground maps in the supported catalog.
+
+| Installed content / add-on folder | Used for |
+| --- | --- |
+| Base game + Remaster / `AAA-v1.3patch`, `Remaster` | The tested game/interface/side configuration |
+| Updated space content / `356` | Additional orbital missions and `SPA0c_ass` / `SPA0g_ass`, the required planet-free space fallback |
+| `HF2` | Tatooine Sandstorm ground variant |
+| `HF3` | Saleucami Hills |
+| `HF5` | [Umbara Capital City](https://www.moddb.com/mods/realistic-maps-by-harrisonfog-rezzed/downloads/custom-map-umbara-capital-city-by-harrisonfog) |
+| `SUL` | Sullust |
+| `TJW` | Tatooine: Dune Outpost and its extra classes |
+
+The additional locations are also listed in the [Remaster DLC content package](https://www.nexusmods.com/battlefront2/mods/1246). Compare the actual installed folders and mission inventory with the table; Command does not bundle these downloads. The development installation also contained `HF4`, `RE1`, `RE2` and `BS1`, but they are not required for the selected standard campaign locations. Known incomplete Bespin/Realistic variants remain excluded.
 
 ## Run setup
 

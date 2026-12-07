@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/logo.png" alt="Galactic Conquest Command" width="720"></p>
+<p align="center"><img src="docs/images/logo.png" alt="Galactic Conquest Command" width="360"></p>
 
 <h1 align="center">Galactic Conquest · Command</h1>
 

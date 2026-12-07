@@ -197,6 +197,9 @@ dialog.battle-dialog:has(.battle-seats) { display:flex;flex-direction:column;hei
 }
 
 html:lang(en) #galaxy .homeworld .world-name::after { content:' · BASE'; }
+.xbox-key,.key.xbox-key { display:inline-grid;place-items:center;vertical-align:middle;flex-shrink:0;width:25px;height:25px;min-width:25px;padding:0;border:1px solid currentColor;border-radius:50%;background:#081420;font:700 14px/1 'Segoe UI',sans-serif; }
+.xbox-a { color:#78d789; }.xbox-b { color:#ff858a; }.xbox-x { color:#79b9ff; }.xbox-y { color:#f5dc6b; }
+.controls .xbox-key { width:22px;height:22px;min-width:22px;font-size:12px; }
 @media (min-width:801px) and (max-width:1500px) {
   .hud { gap:12px; }
   .brand { flex-shrink:0; }

@@ -25,7 +25,7 @@ Star Wars Battlefront II Classic/
 
 Set its video resolution and sensitivity in the game and save. You may use a profile you configured yourself instead. **Player1–Player4 profiles are not required.** Command copies one working profile into every private instance and loads it after network login; Nucleus isolates each physical controller.
 
-For PlayStation controllers, use an Xbox-compatible virtual output such as your existing DS4Windows configuration. Verify that only one output per physical controller is used and that Nucleus sees the intended Xbox devices. Physical DualSense detection alone is insufficient.
+Normal Xbox controllers use XInput directly. For PlayStation controllers, we recommend [DS4Windows](https://github.com/ds4windowsapp/DS4Windows), a community continuation of the original project, configured for an Xbox-compatible virtual output. Verify that only one output per physical controller is used and that Nucleus sees the intended Xbox devices. Physical DualSense detection alone is insufficient.
 
 ## Game and mod content
 
@@ -84,6 +84,6 @@ On the verified Steam executable, the helper allows BF2 processes to wait hidden
 
 ## Start playing
 
-Run `start.bat`, choose Continue or New game, then follow the controller-seat and galaxy setup. English is the default. Start/Menu → Display & audio → Language switches to German immediately and persists the setting. This changes Command's interface, not BF2's installed language files.
+Run `start.bat`, choose Continue or New game, then follow the controller-seat and galaxy setup. English and Xbox button prompts are the defaults. Start/Menu → Motion & ambience → Language switches to German; **Button prompts** switches to PlayStation symbols. Both choices persist and affect Command's display, not BF2's language or controller bindings.
 
 Use `stop.bat` before moving the folder or rerunning setup. Keep backups of `.local/campaign.json` or export a save from the command menu.

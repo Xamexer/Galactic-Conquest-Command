@@ -5,6 +5,11 @@ export function getLanguage(){return language;}
 export function setLanguage(value){language=value==='de'?'de':'en';refresh();return language;}
 export function formatNumber(value){return new Intl.NumberFormat(language==='de'?'de-DE':'en-US').format(Math.round(value));}
 const phrases=`
+Tastensymbole|Button prompts
+Tastensymbole ändern|Change button prompts
+mit A bestätigen|press A to confirm
+Bereits bewegt|Already moved
+Ab nächster Runde|Ready next round
 Oberfläche|Surface
 Einheitenarchiv|Unit archive
 Zur Armee|Back to army

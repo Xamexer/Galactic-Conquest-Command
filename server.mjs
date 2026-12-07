@@ -58,6 +58,7 @@ const server=http.createServer(async(req,res)=>{
           if(data.gamepads){if(!Array.isArray(data.gamepads)||data.gamepads.length>4||data.gamepads.some(p=>p!==null&&(!Number.isInteger(p.index)||p.index<0||p.index>15||typeof p.id!=='string')))throw new Error('Ungültige Gamepad-Zuordnung.');next.gamepads=data.gamepads;}
           if(['vertical','horizontal','quad'].includes(data.layout))next.layout=data.layout;
           if(['en','de'].includes(data.language))next.language=data.language;
+          if(['xbox','playstation'].includes(data.buttonLayout))next.buttonLayout=data.buttonLayout;
           if(typeof data.keepInstances==='boolean'){
             next.keepInstances=data.keepInstances;
             if(!next.keepInstances&&bridge.warm.runtime)await bridge.closeRuntime();

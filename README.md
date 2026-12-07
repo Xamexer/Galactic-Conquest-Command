@@ -26,9 +26,9 @@ This is a local Windows companion, rather than a replacement game engine or an o
 
 <p align="center"><img src="docs/images/galaxy.jpg" alt="Campaign galaxy, fleets and ownership rings" width="1000"></p>
 
-| Continue or start fresh | Prepare a battle |
+| Unlock your troops | Prepare a battle |
 | --- | --- |
-| ![Start menu](docs/images/start-menu.jpg) | ![Battle loadouts](docs/images/battle.jpg) |
+| ![Troop selection and galaxy map](docs/images/preparation.jpg) | ![Both captains choose their battle loadouts](docs/images/battle.jpg) |
 
 ## Features
 
@@ -46,6 +46,7 @@ This is a local Windows companion, rather than a replacement game engine or an o
 - Real BF2 splitscreen through a private Nucleus runtime
 - Verified result receipts, autosaves, save export/import and archived campaigns
 - Optional reuse of hidden, muted game instances between battles
+- Xbox button prompts by default, with optional PlayStation symbols
 - Locally extracted 3D class previews and menu sounds
 
 ## How to Play
@@ -81,9 +82,9 @@ Aurek Relay, Vergence Station and Besh Shipyard are additional strategic nodes, 
 - A saved, working two- or four-player Nucleus BF2 profile
 - Two or four **XInput-compatible** controller outputs
 - A configured BF2 Xbox controller profile, tested for movement, aiming and shooting
-- Compatible Remaster/mod content; see [installation](docs/INSTALLATION.md#game-and-mod-content)
+- **Recommended:** [Harrisonfog's Battlefront II Remaster modpack](https://www.moddb.com/mods/hd-graphics-mod), including its updated maps and sides; see [installation](docs/INSTALLATION.md#game-and-mod-content)
 
-PlayStation controllers need an Xbox-compatible output, for example through your existing DS4Windows setup. PlayStation button symbols in Command do not imply native DualSense input in BF2.
+Standard Xbox controllers are supported through XInput. For PlayStation controllers, we recommend [DS4Windows](https://github.com/ds4windowsapp/DS4Windows) configured to output a virtual Xbox controller. The linked project is a community continuation of the original DS4Windows. PlayStation button symbols in Command only change the visual prompts; they do not enable native DualSense input in BF2.
 
 Microsoft C++ Build Tools with **Desktop development with C++** enable compilation of the optional persistent-session helper. Without it, fresh battle launches remain available. Included Lua 5.0 tools are accompanied by their source and license.
 
@@ -118,14 +119,22 @@ The [full installation guide](docs/INSTALLATION.md) includes prerequisites, prof
 | Input | Action |
 | --- | --- |
 | Left stick / D-pad | Navigate menus; move the galaxy cursor |
-| × / Xbox A | Select or confirm |
-| ○ / Xbox B | Back |
-| △ / Xbox Y | Another ship during destination selection |
-| L2 / R2 | Switch major turn phases |
-| L1 / R1 | Switch preparation tabs |
+| A / PlayStation × | Select or confirm |
+| B / PlayStation ○ | Back |
+| Y / PlayStation △ | Another ship during destination selection |
+| LT / RT (L2 / R2) | Switch major turn phases |
+| LB / RB (L1 / R1) | Switch preparation tabs |
 | Start / Menu | Command menu, including during battle preparation |
 
 In 1v1, P1/P2 take turns controlling Command. In 2v2, P1/P3 are the captains. Both captains can select battle loadouts simultaneously. Keyboard: arrows, Enter, Escape, Q/E for phases, Z/C for preparation tabs and F1 for the menu.
+
+Xbox prompts are the default. Change them under **Start / Menu → Motion & ambience → Button prompts** to use the PlayStation symbols instead; controller bindings remain unchanged.
+
+## Automatic game sessions
+
+After both captains confirm a battle, Command automatically starts Nucleus and the two or four BF2 instances, loads the selected map and assigns each player's faction and available classes. Players still confirm their faction, select a class and deploy in BF2. The real match result returns to Command automatically when its result receipt is available.
+
+On the supported Steam build, with **keep instances running** enabled and the optional helper available, the instances move to an inert waiting map, become hidden and muted, and remain open while you play the campaign. After both captains confirm the next battle, Command loads the new map and brings the game windows back. If reuse is unavailable, the next match uses a fresh launch. Four-player operation and controller behavior after reuse still need full hardware verification.
 
 ## Technology
 

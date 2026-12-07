@@ -51,7 +51,6 @@ docs/*
 docs/images/*
 !docs/images/logo.png
 !docs/images/galaxy.jpg
-!docs/images/start-menu.jpg
 !docs/images/preparation.jpg
 !docs/images/battle.jpg
 tools/GC.Launcher.exe

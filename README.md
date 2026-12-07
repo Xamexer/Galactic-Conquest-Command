@@ -97,8 +97,8 @@ Microsoft C++ Build Tools with **Desktop development with C++** enable compilati
 1. Clone or download the repository:
 
    ```powershell
-   git clone https://github.com/Xamexer/Galactic-Conquest.git
-   cd Galactic-Conquest
+   git clone https://github.com/Xamexer/Galactic-Conquest-Command.git
+   cd Galactic-Conquest-Command
    ```
 
 2. **Prepare Nucleus first.** Install its BF2 handler, select `GameData\BattlefrontII.exe`, assign controllers, run a test and save a Nucleus profile. Close the test session.

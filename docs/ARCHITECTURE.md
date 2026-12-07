@@ -25,6 +25,14 @@ No database, frontend framework, npm runtime dependency or external service is r
 
 The renderer localizes visible text and accessibility attributes. Canonical engine data remains stable so changing language does not rewrite a campaign or break native receipt matching. Numeric formatting follows the selected language. BF2's own language remains controlled by its installation.
 
+## Asset locations
+
+- `assets/artwork/atlases/`: the galaxy, nebula, location artwork and original source atlases. Atlases contain multiple images in a single file.
+- `assets/artwork/planets/` and `assets/artwork/fleets/`: individual map icons. The game loads these directly, so they can be edited independently without affecting neighbouring sprites.
+- `assets/units/`: faction emblems and locally extracted unit models and textures. The extracted models are generated during setup and are not distributed in the repository.
+- `assets/audio/`: local background music and extracted sound effects; these files are not distributed in the repository.
+- `docs/images/`: the project logo and README screenshots; these are documentation images rather than game graphics.
+
 ## Battle lifecycle
 
 1. Validate the selected mission, controller identities and saved Nucleus profile.

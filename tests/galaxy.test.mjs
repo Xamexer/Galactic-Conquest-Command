@@ -94,7 +94,7 @@ test('free nodes cannot be imported with territory, income or changed coordinate
 });
 test('atlas viewports preserve source aspect ratio and crop surface images',()=>{
   const image=atlasImage('surface',11,'surface');assert.match(image,/viewBox="1254 470.5 418 235.25"/);assert.match(image,/preserveAspectRatio="xMidYMid slice"/);
-  assert.match(atlasImage('planet',11),/viewBox="940.5 627 313.5 313.5"/);assert.match(atlasImage('ship',3),/xMidYMid meet/);
+  assert.match(atlasImage('planet',11),/assets\/artwork\/planets\/planet-11\.png/);assert.match(atlasImage('fleet',3),/assets\/artwork\/fleets\/fleet-03\.png/);assert.match(atlasImage('ship',3),/xMidYMid meet/);
 });
 test('installed mission audit separates safe definitions, missing files and supported custom classes',async()=>{
   const audit=JSON.parse(await fs.readFile(new URL('../assets/mod-audit.json',import.meta.url)));assert.ok(audit.summary.missionScripts>=141);

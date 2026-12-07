@@ -10,10 +10,11 @@ files.push('src/server/camera-fix.mjs','src/server/game-audio.mjs','src/server/w
 files.push('scripts/test-warm-production.mjs');
 files.push('scripts/test-warm-network.mjs','src/shared/localization.js','scripts/setup.mjs','scripts/prepare-previews.mjs');
 for(const file of files)execFileSync(process.execPath,['--check',file],{stdio:'inherit'});
-for(const asset of ['galaxy-v4.png','orbital-planets.png','surface-atlas.png','fleets-v5.png','sectors-v5.png','nebula.png'])await fs.access(path.join('assets/generated',asset));
+for(const asset of ['galaxy-v4.png','orbital-planets.png','surface-atlas.png','fleets-v5.png','sectors-v5.png','nebula.png'])await fs.access(path.join('assets/artwork/atlases',asset));
 await fs.access('galaxy-v5.css');
-await fs.access('galaxy-v7.css');await fs.access('assets/generated/tatooine-locations-v7.png');
-for(const file of ['assets/sprites/systems/death-star.png','assets/sprites/systems/umbara.png','assets/generated/deathstar-interior-v5.png','assets/generated/umbara-surface-v5.png'])await fs.access(file);
+await fs.access('galaxy-v7.css');await fs.access('assets/artwork/atlases/tatooine-locations-v7.png');
+for(const file of ['assets/artwork/planets/death-star.png','assets/artwork/planets/umbara.png','assets/artwork/atlases/deathstar-interior-v5.png','assets/artwork/atlases/umbara-surface-v5.png'])await fs.access(file);
+for(const kind of ['planet','fleet'])for(let i=0;i<16;i++)await fs.access(`assets/artwork/${kind==='planet'?'planets':'fleets'}/${kind}-${String(i).padStart(2,'0')}.png`);
 const {FACTIONS,MOD_UNITS}=await import('../src/shared/catalog.js');
 if(process.argv.includes('--local-assets')){
 for(const f of Object.values(FACTIONS))for(const model of f.models)await fs.access(`assets/units/${f.code}/${model}.glb`);

@@ -1,5 +1,7 @@
 # Campaign rules
 
+Command is inspired by the 2005 single-player Galactic Conquest, with custom rules built for local 1v1 and 2v2 play. It is not a one-to-one implementation of the original rules.
+
 ## Objective and turns
 
 Win by owning every world and station. A starting base is valuable, but losing one does not automatically end the campaign. Each team starts with a base and a frigate. Neutral locations have no defending garrison.
@@ -43,6 +45,8 @@ The host's result receipt settles the campaign battle once. Its session identity
 
 ## Controls and settings
 
-P1/P2 lead 1v1; P1/P3 lead 2v2. Left stick or D-pad navigates. × confirms, ○ returns, △ cycles eligible ships during target selection. L2/R2 change phases; L1/R1 change preparation tabs. Start opens the command menu, including during battle preparation.
+Two or four XInput-compatible controller outputs are required, one for each player, for Nucleus splitscreen and assigned in-game controls. Standard Xbox controllers work; a PlayStation controller needs an Xbox-compatible output such as [DS4Windows](https://github.com/ds4windowsapp/DS4Windows). Keyboard input is available for navigating Command, but it does not replace the required game controllers.
+
+P1/P2 lead 1v1; P1/P3 lead 2v2. Left stick or D-pad navigates. A confirms, B returns, Y cycles eligible ships during target selection. LT/RT change phases; LB/RB change preparation tabs. Start opens the command menu, including during battle preparation. The optional PlayStation prompt layout uses ×/○/△, L2/R2 and L1/R1 respectively.
 
 Campaign size, era and combined-battle rules are chosen before a new game. Duration is an estimate, not a match timer or promise. Display motion, fog, galaxy distortion, audio and English/German interface language are adjustable in settings.

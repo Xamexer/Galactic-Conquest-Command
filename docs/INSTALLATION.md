@@ -33,7 +33,9 @@ The current native integration targets the Steam version of the original 2005 ga
 
 The catalog was developed against installed Remaster/conversion content including additional orbital maps, Saleucami, Sullust, Umbara and Tatooine locations. Obtain mods from their authors. [Harrisonfog's maps](https://www.moddb.com/mods/realistic-maps-by-harrisonfog-rezzed) include the additional Umbara Capital City download. The mod packs themselves are not bundled or silently downloaded by setup.
 
-The repository's mission audit describes the development installation. It is not proof that another PC has the same maps. Missing files are checked again before launch. Install matching content or restrict your custom campaign selection to installed locations. Hoth and Endor are Galactic Civil War ground maps in the supported catalog.
+The repository's mission audit describes the development installation. It is not proof that another PC has the same maps. Known referenced files are checked again before launch, but that does not verify game scripts or every dependency. Install matching content or restrict your custom campaign selection to installed locations. Hoth and Endor are Galactic Civil War ground maps in the supported catalog.
+
+**Is Harrisonfog's pack mandatory?** It is the configuration used for development and testing, and is strongly recommended for the current release. Setup does not strictly require the whole pack, and compatibility with an unmodded installation has not been established. Fleet encounters in empty space or at relays use `SPA0c_ass` / `SPA0g_ass` from the tested `356` add-on; missing those missions prevents those encounters from launching. Custom ground locations and orbit missions also need their respective add-ons. Install the tested content for the intended full experience rather than assuming a vanilla installation is supported.
 
 | Installed content / add-on folder | Used for |
 | --- | --- |
@@ -50,6 +52,8 @@ The additional locations are also listed in the [Remaster DLC content package](h
 ## Run setup
 
 Double-click `setup.bat`. You can enter an EXE path or its containing folder. Existing settings are offered as defaults, and a previous settings file is backed up. Setup never resets a campaign.
+
+The interactive prompts ask for **(1)** `BattlefrontII.exe` or `GameData`, **(2)** `NucleusCoop.exe` or its folder, and **(3)** the filename of the working BF2 controller profile. The script detects existing paths when possible, checks the installed BF2 handler and at least one saved Nucleus profile, then stores settings in `.local`, extracts menu sounds from your game and prepares a private Nucleus copy and game alias. It does not download the modpack, install Nucleus, configure controller bindings or create the required Nucleus profile. The four-player layout and controller seats are chosen in Command when starting a campaign.
 
 For scripted setup:
 
@@ -86,4 +90,4 @@ On the verified Steam executable, the helper allows BF2 processes to wait hidden
 
 Run `start.bat`, choose Continue or New game, then follow the controller-seat and galaxy setup. English and Xbox button prompts are the defaults. Start/Menu → Motion & ambience → Language switches to German; **Button prompts** switches to PlayStation symbols. Both choices persist and affect Command's display, not BF2's language or controller bindings.
 
-Use `stop.bat` before moving the folder or rerunning setup. Keep backups of `.local/campaign.json` or export a save from the command menu.
+Use `stop.bat` when finished and before moving the folder or rerunning setup. The launcher starts its Node service separately in the background, so closing the launcher window or browser does not reliably end it or a parked BF2 session. `stop.bat` requests a managed session shutdown and stops the local service. Keep backups of `.local/campaign.json` or export a save from the command menu.

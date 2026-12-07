@@ -1,0 +1,13 @@
+{
+  "id": "e864bd9d-59ab-4542-88e2-96fd766550c2",
+  "nonce": "84761cb6065d002c8c3ea1881d3227e29eae29d8992e2cfc",
+  "playerCount": 2,
+  "expected": {
+    "kind": "team",
+    "winner": 0,
+    "tickets0": 0,
+    "tickets1": 0,
+    "player": 0,
+    "activeProfile": "Player"
+  }
+}

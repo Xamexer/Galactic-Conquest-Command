@@ -1,0 +1,119 @@
+{
+  "created": "2026-11-26",
+  "generator": "Built-in image_gen for the two scene images; existing repository assets for the orbital icons.",
+  "description": "Four logical cells; preserve originals for full quality. The packed 2x2 sheet keeps orbital regions transparent.",
+  "atlas": {
+    "file": "locations-v5.png",
+    "width": 2048,
+    "height": 1152,
+    "columns": 2,
+    "rows": 2,
+    "cellWidth": 1024,
+    "cellHeight": 576
+  },
+  "cells": [
+    {
+      "index": 0,
+      "id": "deathstar-orbit",
+      "file": "../sprites/systems/death-star.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "source": "Existing project asset, predating this revision",
+      "cellRect": [
+        0,
+        0,
+        1024,
+        576
+      ],
+      "contentRect": [
+        384,
+        160,
+        256,
+        256
+      ],
+      "suggestedViewBox": [
+        384,
+        160,
+        256,
+        256
+      ],
+      "usage": "Map node icon; use original file or tight atlas viewBox, not the full padded cell."
+    },
+    {
+      "index": 1,
+      "id": "umbara-orbit",
+      "file": "../sprites/systems/umbara.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "source": "Existing project asset, predating this revision",
+      "cellRect": [
+        1024,
+        0,
+        1024,
+        576
+      ],
+      "contentRect": [
+        1408,
+        160,
+        256,
+        256
+      ],
+      "suggestedViewBox": [
+        1408,
+        160,
+        256,
+        256
+      ],
+      "usage": "Map node icon; use original file or tight atlas viewBox."
+    },
+    {
+      "index": 2,
+      "id": "deathstar-interior",
+      "file": "deathstar-interior-v5.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "source": "Built-in image_gen",
+      "cellRect": [
+        0,
+        576,
+        1024,
+        576
+      ],
+      "suggestedViewBox": [
+        0,
+        576,
+        1024,
+        576
+      ],
+      "usage": "Surface/peek/detail card with cover/slice; concept art, not an in-game screenshot.",
+      "prompt": "Use case: stylized-concept. Asset type: cinematic interior environment artwork for the Death Star battlefield preview in a Battlefront II Galactic Conquest strategy menu. Primary request: a vast gray and charcoal space-station interior, recognizable Imperial architecture with angular wall panels, tall repeating white vertical light strips, glossy dark floor, service walkways above a deep central shaft and an open distant hangar bay revealing the blackness of space. Calm empty location, no people and no combat. Composition: landscape 16:9, polished realistic 3D game environment concept, broad establishing view with structural depth, no large foreground obstruction. Lighting: cool white wall lighting with restrained red instrument lights, detailed readable shadows and subtle haze, neutral steel materials. No orbital station, no planet, no surface landscape, no text, no HUD, no logos, no border, no watermark."
+    },
+    {
+      "index": 3,
+      "id": "umbara-surface",
+      "file": "umbara-surface-v5.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "source": "Built-in image_gen",
+      "cellRect": [
+        1024,
+        576,
+        1024,
+        576
+      ],
+      "suggestedViewBox": [
+        1024,
+        576,
+        1024,
+        576
+      ],
+      "usage": "Surface/peek/detail card with cover/slice; concept art, not an in-game screenshot.",
+      "prompt": "Use case: stylized-concept. Asset type: environment scene preview for the Umbara battlefield in a local Battlefront II Galactic Conquest menu, not a screenshot or an orbital view. Primary request: cinematic realistic alien jungle under a perpetual deep violet twilight sky, very tall twisted dark tree trunks and giant translucent glowing mushroom-like plant canopies, low pale blue mist, scattered softly luminous blue and purple vegetation, wet black soil and a narrow path leading toward the dim distant angular spires of an alien capital. Atmospheric professional game environment artwork, fine natural material detail. Composition: landscape 16:9, strong depth, spacious scene readable as a thumbnail; no foreground character or large foreground object. Full image is scenery edge to edge, no circular frame, no text, no HUD, no logos, no border, no watermark, no weapons or combat."
+    }
+  ],
+  "generationNote": "The attempted new Death Star orbital icon returned moderation_blocked at the output stage. No retry or API/CLI fallback was used. Existing transparent icon was inspected and reused instead."
+}

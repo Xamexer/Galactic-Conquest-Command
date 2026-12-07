@@ -1,0 +1,80 @@
+{
+  "TJWc_con": {
+    "rep": {
+      "soldier": {
+        "name": "212. Angriffsbataillon · Klonkrieger",
+        "nativeClass": "rep_inf_ep3_rifleman",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212rifleman"
+      },
+      "assault": {
+        "name": "212. Angriffsbataillon · Panzerabwehr",
+        "nativeClass": "rep_inf_ep3_rocketeer",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212rifleman"
+      },
+      "sniper": {
+        "name": "212. Angriffsbataillon · Scharfschütze",
+        "nativeClass": "rep_inf_ep3_sniper",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212rifleman"
+      },
+      "engineer": {
+        "name": "212. Angriffsbataillon · Ingenieur",
+        "nativeClass": "rep_inf_ep3_engineer",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212engineer"
+      },
+      "officer": {
+        "name": "212. Angriffsbataillon · Offizier",
+        "nativeClass": "rep_inf_ep3_officer",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212heavy"
+      },
+      "special": {
+        "name": "212. Angriffsbataillon · Jet-Truppler",
+        "nativeClass": "rep_inf_ep3_jettrooper",
+        "folder": "rep",
+        "model": "tjw_rep_inf_212jettrooper"
+      }
+    },
+    "cis": {
+      "soldier": {
+        "name": "Superkampfdroide",
+        "nativeClass": "cis_inf_rifleman",
+        "folder": "cis",
+        "model": "tjw_cis_inf_sbdroid"
+      },
+      "assault": {
+        "name": "Angriffsdroide",
+        "nativeClass": "cis_inf_rocketeer",
+        "folder": "cis",
+        "model": "tjw_cis_inf_bdroid"
+      },
+      "sniper": {
+        "name": "Assassin-Droide",
+        "nativeClass": "cis_inf_sniper",
+        "folder": "cis",
+        "model": "tjw_cis_inf_bdroid"
+      },
+      "engineer": {
+        "name": "Ingenieurdroide",
+        "nativeClass": "cis_inf_engineer",
+        "folder": "cis",
+        "model": "tjw_cis_inf_bdroid"
+      },
+      "officer": {
+        "name": "Droiden-Marine",
+        "nativeClass": "cis_inf_marine",
+        "folder": "cis",
+        "model": "tjw_cis_inf_bdroid"
+      },
+      "special": {
+        "name": "MagnaWächter",
+        "nativeClass": "cis_inf_magnaguard_ptc",
+        "folder": "cis",
+        "model": "tjw_cis_inf_magnaguard"
+      }
+    }
+  }
+}

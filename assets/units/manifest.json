@@ -1,0 +1,35 @@
+{
+  "rep": [
+    "rep_inf_ep3trooper",
+    "rep_inf_ep3heavytrooper",
+    "rep_inf_ep3sniper",
+    "rep_inf_ep3armoredpilot",
+    "rep_inf_clonecommander",
+    "rep_inf_ep3jettrooper",
+    "rep_inf_ep3spacepilot"
+  ],
+  "cis": [
+    "cis_inf_sbdroid",
+    "cis_inf_bdroid",
+    "cis_inf_magnaguard",
+    "cis_walk_droideka"
+  ],
+  "all": [
+    "all_inf_soldier",
+    "all_inf_vanguard",
+    "all_inf_marksperson",
+    "all_inf_engineer",
+    "all_inf_bothanspy",
+    "all_inf_wookie",
+    "all_inf_pilot"
+  ],
+  "imp": [
+    "imp_inf_stormtrooper",
+    "imp_inf_shocktrooper",
+    "imp_inf_scout",
+    "imp_inf_atatcommander",
+    "imp_inf_gunner",
+    "imp_inf_darktrooper",
+    "imp_inf_pilot"
+  ]
+}

@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {compileLvl,wrapShell} from './build-lvl.mjs';
+import {toLua} from '../src/server/bridge.mjs';
+const p=JSON.parse(await fs.readFile('.local/probe.json','utf8'));
+const all={soldier:true};
+const plan={id:'isolated-hook-probe',nonce:'probe-native-save',output:path.join(p.probe,'events.log'),player:0,team:1,kind:'ground',tickets:75,unitCount:4,allowed:{1:all,2:all},garrison:{1:false,2:false}};
+const source='GC_PLAN='+toLua(plan)+'\n'+await fs.readFile('integration/battle-hook.lua','utf8')+`\nlocal post=ScriptPostLoad\nScriptPostLoad=function() post();local timer=CreateTimer("gc_probe_finish");SetTimerValue(timer,180);GC_PROBE_TIMER=OnTimerElapse(function() MissionVictory(1) end,timer);StartTimer(timer) end`;
+await compileLvl(source,path.join(p.game,'data','_lvl_pc','user_script_11.lvl'));
+const original='D:/Spiele/SteamLibrary/steamapps/common/Star Wars Battlefront II Classic/GameData/data/_lvl_pc/shell.lvl';
+await wrapShell(original,path.join(p.game,'data','_lvl_pc','shell.lvl'),'GC_SHELL='+toLua({team:1,faction:'rep',nickname:'GC_Probe_P1',profile:'Player1_gamepad'})+'\n'+await fs.readFile('integration/autonet-hook.lua','utf8'));
+await wrapShell(original.replace('shell.lvl','ingame.lvl'),path.join(p.game,'data','_lvl_pc','ingame.lvl'),'GC_UI='+toLua(plan)+'\n'+await fs.readFile('integration/side-hook.lua','utf8'),'ifs_sideselect','gc_original_sideselect');
+console.log(p.game);

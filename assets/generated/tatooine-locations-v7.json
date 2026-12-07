@@ -1,0 +1,70 @@
+{
+  "created": "2026-11-26",
+  "file": "tatooine-locations-v7.png",
+  "source": "Built-in image_gen, one new 2×2 atlas; no reference image or API/CLI fallback.",
+  "width": 1672,
+  "height": 941,
+  "columns": 2,
+  "rows": 2,
+  "cellWidth": 836,
+  "cellHeight": 470.5,
+  "transparency": false,
+  "sha256": "f78de124ac586bf2e7420b76457951b059b51380285040967ff09f6634ad93fc",
+  "description": "One Tatooine planet with four environment previews. Cinematic generated concept artwork, not in-game screenshots. Row-major ordering is intentional.",
+  "aspectNote": "Requested 16:9 scenes. Built-in output is 1672×941; use fractional half-height viewBoxes and preserve aspect ratio with xMidYMid slice rather than stretching.",
+  "cells": [
+    {
+      "index": 0,
+      "id": "mos-eisley",
+      "name": "Mos Eisley",
+      "missionPrefix": "tat2",
+      "position": "top-left",
+      "viewBox": [
+        0,
+        0,
+        836,
+        470.5
+      ]
+    },
+    {
+      "index": 1,
+      "id": "jabbas-palace",
+      "name": "Jabbas Palast · Außenansicht",
+      "missionPrefix": "tat3",
+      "position": "top-right",
+      "viewBox": [
+        836,
+        0,
+        836,
+        470.5
+      ]
+    },
+    {
+      "index": 2,
+      "id": "sandstorm",
+      "name": "Sandsturm",
+      "missionPrefix": "HF2",
+      "position": "bottom-left",
+      "viewBox": [
+        0,
+        470.5,
+        836,
+        470.5
+      ]
+    },
+    {
+      "index": 3,
+      "id": "dune-outpost",
+      "name": "Dune Outpost",
+      "missionPrefix": "TJW",
+      "position": "bottom-right",
+      "viewBox": [
+        836,
+        470.5,
+        836,
+        470.5
+      ]
+    }
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: ONE production-ready environment texture atlas for the Tatooine location previews of a Battlefront II Galactic Conquest strategy menu. Create a single landscape 16:9 atlas arranged as an EXACT 2-by-2 grid of FOUR equally sized 16:9 scenes. Target whole canvas 2048x1152, each scene 1024x576. Each scene fills its own quadrant edge to edge. Hard exact joins at the middle horizontal and vertical lines, NO gutters, NO borders, NO captions. Keep all four scenes completely separate, do not allow buildings or landscape to cross a quadrant boundary. Cinematic realistic game-environment art with consistent sandstone materials and warm desert light. Quadrants in this exact row-major order: TOP LEFT, index 0: Mos Eisley, establishing view across a dense Tatooine desert settlement, low rounded beige adobe and sandstone buildings with domed roofs, winding narrow streets, antennae, vaporator equipment, a few distant docking towers and endless dry dunes behind; recognizable inhabited spaceport, not a generic medieval town. TOP RIGHT, index 1: Jabba's Palace exterior, a massive isolated ocher fortified palace on a rocky desert escarpment, one tall cylindrical main tower rising beside broad low domed palace structures, huge reinforced entrance at the foot of the complex, barren rocky desert around it; exterior only, no interior. BOTTOM LEFT, index 2: Tatooine sandstorm, a settlement's low domed buildings and moisture vaporators being obscured by a sweeping orange dust front, strong wind lifting fine sand across a deserted road, warm atmospheric silhouette, visibility reduced by dust but enough foreground structure to read as a real playable location, not just abstract fog. BOTTOM RIGHT, index 3: Dune Outpost, fortified military desert outpost in a rocky Tatooine basin, low beige utilitarian military structures, defensive walls and antenna mast, landing pad, supply crates and angular prefab elements, distant sand dunes; military base clearly distinct from the Mos Eisley civilian settlement. All scenes: wide establishing environment views, readable thumbnail composition, physically plausible materials, detailed but restrained cinematic atmosphere. No close-up people, no combat, no text, no numbers, no letters, no logos, no UI, no watermark, no orbital planets, no spheres, no outer-space scenes, no inset frames."
+}

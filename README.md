@@ -26,9 +26,9 @@ This is a local Windows companion, rather than a replacement game engine or an o
 
 ## Preview
 
-<p align="center"><img src="docs/images/galaxy-preview.webp" alt="Animated galaxy map with the Felucia preview" width="1000"></p>
+<p align="center"><img src="docs/images/galaxy-preview-1080.webp" alt="Animated galaxy map with the Felucia preview" width="1000"></p>
 
-<p align="center"><img src="docs/images/preparation.jpg" alt="Troop selection and galaxy map" width="49%"> <img src="docs/images/battle.jpg" alt="Both captains choose their battle loadouts" width="49%"></p>
+<p align="center"><img src="docs/images/preparation-1080.jpg" alt="Troop selection and galaxy map" width="49%"> <img src="docs/images/battle-1080.jpg" alt="Both captains choose their battle loadouts" width="49%"></p>
 
 ## Features
 

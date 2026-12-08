@@ -50,9 +50,9 @@ docs/*
 !docs/images/
 docs/images/*
 !docs/images/logo.png
-!docs/images/galaxy-preview.webp
+!docs/images/galaxy-preview-1080.webp
 !docs/images/galaxy-preview.mp4
-!docs/images/preparation.jpg
-!docs/images/battle.jpg
+!docs/images/preparation-1080.jpg
+!docs/images/battle-1080.jpg
 tools/GC.Launcher.exe
 tools/lua50/probe.*

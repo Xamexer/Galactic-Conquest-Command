@@ -26,7 +26,9 @@ This is a local Windows companion, rather than a replacement game engine or an o
 
 ## Preview
 
-<p align="center"><img src="docs/images/galaxy.jpg" alt="Campaign galaxy, fleets and ownership rings" width="1000"></p>
+<p align="center"><a href="docs/images/galaxy-preview.mp4"><img src="docs/images/galaxy-preview.webp" alt="Animated galaxy map with the Felucia preview" width="1000"></a></p>
+
+<p align="center"><a href="docs/images/galaxy-preview.mp4">Watch the 1440p preview video</a></p>
 
 | Unlock your troops | Prepare a battle |
 | --- | --- |
